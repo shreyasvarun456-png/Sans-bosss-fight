@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>UNDERTALE</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+		<meta name="description" content="Fangame of Sans battle from the amazing game Undertale by TobyFox!" />
+		<link rel="stylesheet" href="style.css?v=battle4" />
+		<link rel="icon" type="image/png" href="img/fav_red.png" />
+		<script type="text/javascript" src="js/jquery.js"></script>
+		<script defer src="js/game.js?v=battle4"></script>
+	</head>
+	<body onLoad="self.focus()">
+		<div id="window">
+			<div id="heart_fight_start"></div>
+			<div id="window_game">
+				<div id="char_box">
+					<div id="miss_container" style="background: blue"></div>
+					<img id="sans" src="img/sans.gif" draggable="false" style="margin-left: -8px;"/>
+				</div>
+				<div id="dial_box_zone">
+					<div id="dialogue_box" style="width: 565px">
+						<div id="text_box"></div>
+					</div>
+				</div>
+				<div id="player_info">
+					<p>Chara</p><p>LV 19</p><span>HP</span><div style="display: inline-block; margin: 0 15px -3px 0; width: 110px; height: 21px; background: red;"><div id="HP_left" style="width: 110px"></div></div><p id="hp_numb" style="margin-right: 7px">92</p><p>/ 92</p>
+				</div>
+				<div id="action_zone">
+					<div id="action_buttons">
+						<div id="selector1" class="hover"></div>
+						<div id="selector2"></div>
+						<div id="selector3"></div>
+						<div id="selector4"></div>
+					</div>
+				</div>
+			</div>
+			<button id="music_toggle" type="button" aria-pressed="true">♫ MUSIC: ON</button>
+			<br>
+		</div>
+		<br><br>
+	
+    <div id="mobile_controls" aria-label="Touch controls">
+      <div class="touch_actions">
+        <button type="button" class="touch_key touch_ok" data-key="13">OK</button>
+        <button type="button" class="touch_key touch_cancel" data-key="88">X</button>
+      </div>
+      <div class="touch_dpad" aria-label="Movement arrows">
+        <button type="button" class="touch_key arrow up" data-key="38" aria-label="Up">▲</button>
+        <div class="dpad_middle">
+          <button type="button" class="touch_key arrow" data-key="37" aria-label="Left">◀</button>
+          <button type="button" class="touch_key arrow" data-key="39" aria-label="Right">▶</button>
+        </div>
+        <button type="button" class="touch_key arrow down" data-key="40" aria-label="Down">▼</button>
+      </div>
+    </div>
+  </body>
+</html>
